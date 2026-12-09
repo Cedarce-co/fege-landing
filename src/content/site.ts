@@ -295,6 +295,8 @@ export const footer = {
         { href: "/security", label: "Security" },
         { href: "/download", label: "Waitlist" },
         { href: "/#faq", label: "FAQ" },
+        { href: "/privacy", label: "Privacy Policy" },
+        { href: "/terms", label: "Terms of Use" },
       ],
     },
     {
