@@ -126,8 +126,8 @@ export function HowSteps() {
             {home.howItWorks.headline}
           </motion.h2>
           <div className="mt-8 flex justify-center">
-            <Button href="/d/demo" variant="white" size="lg">
-              See the Deal Page
+            <Button href="/c/demo" variant="white" size="lg">
+              See the contract page
             </Button>
           </div>
         </div>

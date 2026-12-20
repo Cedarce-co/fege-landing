@@ -12,8 +12,8 @@ export default function NotFound() {
         crumb="Not found"
       />
       <div className="section-pad page-width flex justify-center py-12">
-        <Button href="/d/demo" variant="white" size="lg">
-          Sample Deal Page
+        <Button href="/c/demo" variant="white" size="lg">
+          Sample contract page
         </Button>
       </div>
     </>
