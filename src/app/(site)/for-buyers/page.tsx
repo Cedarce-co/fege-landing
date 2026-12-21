@@ -43,7 +43,7 @@ export default function ForBuyersPage() {
               <p className="text-lg text-white/75">
                 You are right not to pay before you see the goods. The seller is
                 right not to send them before they are paid. Open the official Fege
-                link in the chat, add your phone, review the terms, pay on Fege,
+                contract page in the chat, add your phone, review the terms, pay on Fege,
                 track fulfilment, then confirm only when the goods arrive. If
                 something is wrong, raise it with evidence before the check window
                 ends.

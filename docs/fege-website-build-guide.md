@@ -91,9 +91,9 @@ apps/web/
 | `/` | Convince a seller to download | Hero, problem strip, how it works (4 steps), sample deal and sample contract page, seller benefits, buyer protection, pricing summary, security strip, FAQ highlights, final CTA |
 | `/how-it-works` | Make the flow obvious | Four steps with illustrations, a "what the buyer sees" block, a "what you see" block, CTA |
 | `/for-sellers` | Sell the benefits | Core pitch, benefits grid, one seller story, fee summary, CTA |
-| `/for-buyers` | Calm the buyer | How the lock works, what the buyer sees, how disputes work, how to spot fake links, CTA to ask the seller for a Fege link |
+| `/for-buyers` | Calm the buyer | How the lock works, what the buyer sees, how disputes work, how to spot a fake page, CTA to ask the seller for a Fege contract page |
 | `/pricing` | Be plain about money | Fee explained with one worked example, who pays, what is free, Pro teaser, FAQ |
-| `/security` | Earn trust | Licensed partner [CONFIRM], identity checks, risk checks, evidence and disputes, privacy, official links, report a fake message |
+| `/security` | Earn trust | Licensed partner [CONFIRM], identity checks, risk checks, evidence and disputes, privacy, official pages, report a fake message |
 | `/scam-awareness` | Be useful and shareable | Article list, short articles, share buttons |
 | `/about` | Show who is behind it | Mission, team [CONFIRM], company details [CONFIRM] |
 | `/contact` | Be reachable | WhatsApp link, email, form, hours |
@@ -159,7 +159,7 @@ Required components on every page: header with a Download button, footer with po
 
 - Secure headers and a content security policy. No wildcard origins.
 - Environment variables for store links, analytics and form endpoints.
-- A published "official links" page that lists every real Fege address, store listing and social handle, to defend against lookalike scams.
+- A published "official pages" list of every real Fege address, store listing and social handle, to defend against lookalike scams.
 - Register defensive domains and variants early.
 
 ---
@@ -222,7 +222,7 @@ Always design vertical first, add captions on every video, and keep text on bann
 - Sellers should hear this: build instant trust for your business.
 - Lead with winning the sale. Use scams as proof, not as the headline.
 - Never shout or scare. No "100% safe", "guaranteed" or "no scams ever".
-- Say what happens in order: create the contract, share the official link in the chat, the buyer opens it and adds their phone, both sides accept the terms, they pay, the money is held, you fulfil and track delivery, they confirm, you get paid. If something is wrong, evidence and disputes matter.
+- Say what happens in order: create the contract, share the official contract page in the chat, the buyer opens it and adds their phone, both sides accept the terms, they pay, the money is held, you fulfil and track delivery, they confirm, you get paid. If something is wrong, evidence and disputes matter. User-facing copy says "contract page", never "open this link".
 - Say "send a contract", never "send the deal". Use "deal" only for winning the sale: "win the deal". The buyer page is the contract page at `/c/{code}`.
 - No em dashes. Write in plain punctuation.
 
@@ -289,8 +289,8 @@ Headline: Sound familiar?
 Closing line: Both of you are right. Why lose the sale? Fege holds the middle.
 
 **How it works (4 steps)**
-1. **Share the contract in the chat.** Create the contract in under a minute: the goods, the price, delivery and what both of you agree. Then paste the official Fege link in Instagram, Facebook, TikTok, WhatsApp or any other chat.
-2. **They see the contract.** They open the link in that chat, add their phone, and review your name, the goods, the price and the conditions. When they accept, both sides are on the same terms.
+1. **Share the contract in the chat.** Create the contract in under a minute: the goods, the price, delivery and what both of you agree. Then paste the official Fege contract page in Instagram, Facebook, TikTok, WhatsApp or any other chat.
+2. **They see the contract.** They open the contract page in that chat, add their phone, and review your name, the goods, the price and the conditions. When they accept, both sides are on the same terms.
 3. **Their money is held.** They pay on the contract page. The money stays held while you fulfil the order. You track delivery and keep proof along the way.
 4. **They see the goods. You get paid.** When they confirm, or the check window ends with no problem, the money is released to you. If something is wrong, report it and we review the evidence.
 
@@ -333,7 +333,7 @@ Button: Download the app.
 | About | We build trust for people who sell on their phones | Fege exists so honest sellers stop losing sales to doubt. |
 | Contact | Talk to a real person | We reply on WhatsApp and email. [CONFIRM hours] |
 | Download | Get Fege on your phone | Scan the code or choose your store. |
-| 404 | We could not find that page | If a link asked you to pay, do not. Go to fege.africa. |
+| 404 | We could not find that page | If a message asked you to pay, do not. Go to fege.africa. |
 
 ### 14.6 Buttons and labels
 
@@ -346,13 +346,13 @@ Download the app. Get it on Google Play. Download on the App Store. See how it w
 - Contact error: That did not send. Please try again or message us on WhatsApp.
 - Cookie banner: We use essential cookies to run this site. With your permission we also use analytics to improve it.
 - Waitlist: Be first to know when Fege is in your store. We only use your email for this.
-- Link check: Not sure a message is from us? Real Fege links always start with fege.africa.
+- Page check: Not sure a message is from us? Real Fege pages always start with fege.africa.
 
 ### 14.8 FAQ drafts (keep short, confirm claims)
 
 **Sellers**
 - *What is Fege?* Fege is a transaction contract solution. It builds instant trust for your business. You will not sell without pay. They will not pay before they see the goods. It is not an invoice, and it is not an app that only locks money.
-- *Do my buyers need to download anything?* No. They open your link in Instagram, Facebook, TikTok, WhatsApp or any other chat, review the contract, add their phone, and pay there.
+- *Do my buyers need to download anything?* No. They open the contract page in Instagram, Facebook, TikTok, WhatsApp or any other chat, review the contract, add their phone, and pay there.
 - *What does it cost?* [CONFIRM] Fees are shown on the contract before anyone pays.
 - *When do I get my money?* After the buyer confirms the goods, or when the check window ends with no problem. With Auto-payout it goes straight to your bank.
 - *What if something goes wrong?* Report it before the check window ends. We review the evidence: the contract terms, delivery proof, tracking and messages. Real people handle disputes.
@@ -360,7 +360,7 @@ Download the app. Get it on Google Play. Download on the App Store. See how it w
 **Buyers**
 - *Is my money safe?* Your payment is held under the contract until you confirm the goods. [CONFIRM partner wording]
 - *What if I do not get my order?* Report it before the check window ends and our team reviews the evidence.
-- *How do I know the link is real?* It starts with fege.africa. We never ask you to pay a personal account.
+- *How do I know the contract page is real?* It starts with fege.africa. We never ask you to pay a personal account.
 - *Do I need an account?* No. You only need your phone.
 
 ### 14.9 Banner and ad lines
@@ -372,7 +372,7 @@ Download the app. Get it on Google Play. Download on the App Store. See how it w
 | Seller, speed | Send a contract in a minute. | Money held. You get the alert. | Download |
 | Buyer, safe | You are right to wait. | Money stays held until you see the goods. | Learn more |
 | Both | Not an invoice. Not just escrow. | Send a contract, not an account number. | See how |
-| Awareness | Spot the scam. Pay on Fege. | Real links start with fege.africa. | Read the guide |
+| Awareness | Spot the scam. Pay on Fege. | Real pages start with fege.africa. | Read the guide |
 
 ### 14.10 Video scripts
 
@@ -385,7 +385,7 @@ Download the app. Get it on Google Play. Download on the App Store. See how it w
 
 **30-second explainer**
 - 0 to 5s: A chat stalls. Voiceover: "You are not wrong. Your customer is also right."
-- 5 to 12s: Seller pastes the official Fege link in the chat. "Use Fege now."
+- 5 to 12s: Seller pastes the official Fege contract page in the chat. "Use Fege now."
 - 12 to 20s: Buyer opens the contract, adds their phone, sees the goods and the price, pays. "They will not pay before they see what they are buying."
 - 20 to 27s: Seller sends the goods, buyer confirms, money lands. "They see the goods. You get paid."
 - 27 to 30s: Logo and tagline. "Fege. You're not wrong. Your customers are also right."
@@ -402,7 +402,7 @@ Video rules: captions always, first 2 seconds show the problem, real people and 
 ### 14.11 App screenshot captions
 
 1. Send the contract in under a minute.
-2. Share the official link in the chat. Win the sale.
+2. Share the official contract page in the chat. Win the sale.
 3. Know the moment money is locked.
 4. Book delivery in one tap.
 5. Get paid without stress.
@@ -416,7 +416,7 @@ Video rules: captions always, first 2 seconds show the problem, real people and 
 
 ### 14.13 Message the buyer receives (for mockups)
 
-Share caption, pasted in the current chat: "[Business name] · 2 Ankara tote bags · ₦36,000. Pay on Fege. Your money stays held until you confirm delivery. fege.africa/c/xxxx"
+Share caption, pasted in the current chat: "[Business name] · 2 Ankara tote bags · ₦36,000. Pay on Fege. Your money stays held until you confirm delivery. Contract page: fege.africa/c/xxxx"
 Preview card: product photo, business name, item name, ₦ amount, official host. Never the buyer's name, phone or address.
 
 ### 14.14 Nigerian Pidgin lines (optional, review with a native speaker before use)
@@ -431,7 +431,7 @@ Preview card: product photo, business name, item name, ₦ amount, official host
 |---|---|
 | contract, held, confirmed, goods, both sides, win the deal | "send the deal", calling Fege an invoice app or just escrow |
 | protected, held, confirmed, released, verified | guaranteed, 100% safe, no scams ever |
-| link, delivery code, evidence | jargon like custody, settlement, ledger |
+| contract page, Fege PIN, evidence | jargon like custody, settlement, ledger |
 | first-time customers, strangers, new buyers | fear language, shaming sellers or buyers |
 | "our licensed partner bank" only after confirmed | "Fege Bank" or any use of the word bank in our name |
 | plain figures with source and date | made-up numbers or testimonials |

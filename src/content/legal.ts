@@ -23,7 +23,7 @@ export const privacy: LegalDoc = {
   subhead: "What we collect, why we collect it, and the choices you have.",
   updated: "21 December 2026",
   intro: [
-    "Fege is a product of Cedarce Technologies, Lekki, Lagos, Nigeria (\"Fege\", \"we\", \"us\"). This policy explains how we handle personal data when you use the Fege website at fege.africa, the Fege Seller App for Android and iOS, and the contract pages buyers open from a seller's link.",
+    "Fege is a product of Cedarce Technologies, Lekki, Lagos, Nigeria (\"Fege\", \"we\", \"us\"). This policy explains how we handle personal data when you use the Fege website at fege.africa, the Fege Seller App for Android and iOS, and the contract pages buyers open from a seller.",
     "We follow the Nigeria Data Protection Act 2023. We collect only what we need to run safe transactions, and we never sell your personal data.",
   ],
   sections: [
@@ -158,7 +158,7 @@ export const terms: LegalDoc = {
     {
       title: "What Fege is",
       paragraphs: [
-        "Fege is a transaction contract solution, not an invoice and not just escrow. A seller creates a contract that sets out the goods, the price and the delivery terms, then shares the official Fege link in the chat they are already in. When the buyer opens that link, adds their phone, accepts and pays, the money is held by our licensed partner until the buyer confirms the goods or the check window ends with no problem reported. Then the money is released to the seller.",
+        "Fege is a transaction contract solution, not an invoice and not just escrow. A seller creates a contract that sets out the goods, the price and the delivery terms, then shares the official Fege contract page in the chat they are already in. When the buyer opens that contract page, adds their phone, accepts and pays, the money is held by our licensed partner until the buyer confirms the goods or the check window ends with no problem reported. Then the money is released to the seller.",
         "Fege is not a bank and is not the buyer or seller of any goods. The sale is between the buyer and the seller. Fege provides the contract, the payment hold, tracking, evidence and dispute review.",
       ],
     },
@@ -214,7 +214,7 @@ export const terms: LegalDoc = {
         "Commit fraud, launder money, or pretend to be someone else.",
         "Send spam, or contact buyers who did not agree to be contacted.",
         "Copy, reverse engineer, overload or interfere with Fege, or use it to harm others.",
-        "Create fake messages or pages that look like Fege. Official Fege links are on fege.africa only.",
+        "Create fake messages or pages that look like Fege. Official Fege pages are on fege.africa only.",
       ],
     },
     {

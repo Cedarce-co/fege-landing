@@ -85,7 +85,7 @@ export const home = {
         id: "instagram",
         label: "Instagram",
         title: "Sell where they already are",
-        text: "Share the official Fege link in DMs. Buyers open it there, add their phone, and pay without downloading anything.",
+        text: "Share the official Fege contract page in DMs. Buyers open it there, add their phone, and pay without downloading anything.",
         image: "/images/sabhyata-sahu-Qzcqwkq7exc-unsplash.jpg",
         cta: "See for sellers",
         href: "/for-sellers",
@@ -93,8 +93,8 @@ export const home = {
       {
         id: "whatsapp",
         label: "WhatsApp",
-        title: "One link in the chat",
-        text: "Paste the official Fege link in the chat. They open it there. The money stays held until they see the goods.",
+        title: "The contract page in the chat",
+        text: "Paste the official Fege contract page in the chat. They open it there. The money stays held until they see the goods.",
         image: "/images/arpad-czapp-Cg94g0QFHv4-unsplash.jpg",
         cta: "See for buyers",
         href: "/for-buyers",
@@ -116,14 +116,14 @@ export const home = {
         id: "deal",
         label: "Contract page",
         title: "What your buyer opens",
-        text: "They open the official link, add their phone, review and accept the terms, pay securely, track fulfilment, then confirm the goods before money is released.",
+        text: "They open the official contract page, add their phone, review and accept the terms, pay securely, track fulfilment, then confirm the goods before money is released.",
         image: "/images/i-m-zion-KCPnPgAgz9s-unsplash.jpg",
       },
     ],
   },
   assistant: {
     headline: "Use Fege now.",
-    body: "Share the official link in the chat you are already in. They review the contract, add their phone and pay. Money is held while you fulfil the order. They confirm the goods, then you get paid.",
+    body: "Share the official contract page in the chat you are already in. They review the contract, add their phone and pay. Money is held while you fulfil the order. They confirm the goods, then you get paid.",
     cta: "See how it works",
     href: "/how-it-works",
   },
@@ -170,22 +170,22 @@ export const home = {
       {
         number: "01",
         title: "Share the contract in the chat.",
-        text: "Create the contract in under a minute: the goods, the price, delivery and what both of you agree. Then paste the official Fege link in Instagram, Facebook, TikTok, WhatsApp or any other chat.",
+        text: "Create the contract in under a minute: the goods, the price, delivery and what both of you agree. Then paste the official Fege contract page in Instagram, Facebook, TikTok, WhatsApp or any other chat.",
       },
       {
         number: "02",
         title: "They see the contract.",
-        text: "They open the link in that chat, add their phone, and review your name, the goods, the price and the conditions. When they accept, both sides are on the same terms.",
+        text: "They open the contract page in that chat, add their phone, and review your name, the goods, the price and the conditions. When they accept, both sides are on the same terms.",
       },
       {
         number: "03",
         title: "Their money is held.",
-        text: "They pay on the contract page. The money stays held while you fulfil the order. You track delivery and keep proof along the way.",
+        text: "They pay on the contract page. The money stays held while you fulfil the order. When your rider leaves, add Handover so the buyer can check it.",
       },
       {
         number: "04",
         title: "They see the goods. You get paid.",
-        text: "When they confirm, or the check window ends with no problem, the money is released to you. If something is wrong, report it and we review the evidence.",
+        text: "They confirm the Fege PIN, then have time to check the item. When they sign off, or the check window ends with no problem, the money is released to you.",
       },
     ],
   },
@@ -202,7 +202,7 @@ export const home = {
       },
       {
         q: "Do my buyers need to download anything?",
-        a: "No. They open your link in Instagram, Facebook, TikTok, WhatsApp or any other chat, review the contract, add their phone, and pay there.",
+        a: "No. They open the contract page in Instagram, Facebook, TikTok, WhatsApp or any other chat, review the contract, add their phone, and pay there.",
       },
       {
         q: "When do I get my money?",
@@ -228,7 +228,7 @@ export const pages = {
   forBuyers: {
     headline: "You are right to wait for the goods",
     subhead:
-      "Open the official link. Add your phone. Review the contract. Pay on Fege. Track the order. Confirm only when you see the goods. The seller gets paid after that.",
+      "Open the official contract page. Add your phone. Review the contract. Pay on Fege. Track the order. Confirm only when you see the goods. The seller gets paid after that.",
   },
   pricing: {
     headline: "Fees you can see before you commit",

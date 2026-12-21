@@ -46,7 +46,7 @@ export function WaitlistForm() {
           autoComplete="name"
           value={name}
           onChange={(event) => setName(event.target.value)}
-          placeholder="Ada Okonkwo"
+          placeholder="Zainab Anosike"
           className={fieldClass}
         />
       </label>

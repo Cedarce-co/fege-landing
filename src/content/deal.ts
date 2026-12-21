@@ -26,7 +26,7 @@ export const sampleDeals: Record<string, Deal> = {
     amount: 36000,
     currency: "NGN",
     messagePreview:
-      "Chioma Bags · 2 Ankara tote bags · ₦36,000\nPay on Fege. Your money stays held until you confirm delivery.\nfege.africa/c/demo",
+      "Chioma Bags · 2 Ankara tote bags · ₦36,000\nPay on Fege. Your money stays held until you confirm delivery.\nContract page: fege.africa/c/demo",
     createdLabel: "Sent just now",
   },
 };
@@ -35,11 +35,11 @@ export const dealCopy = {
   safety: "Your payment stays held until you confirm the goods.",
   protectionTitle: "You are right to wait for the goods",
   protectionBody:
-    "The seller is right to want pay before they send them. Fege holds the middle. You open the official link, add your phone, review and accept the terms, pay securely, track fulfilment, then confirm only when you see the goods. If something is wrong, report it before the check window ends and we review the evidence.",
+    "The seller is right to want pay before they send them. Fege holds the middle. You open the official contract page, add your phone, review and accept the terms, pay securely, track fulfilment, then confirm only when you see the goods. If something is wrong, report it before the check window ends and we review the evidence.",
   steps: [
     {
       title: "Review and add your phone",
-      text: "Open the official link in the chat. Add your phone, then check the seller, the goods, the price and the conditions. Accept only when the terms are clear.",
+      text: "Open the official contract page in the chat. Add your phone, then check the seller, the goods, the price and the conditions. Accept only when the terms are clear.",
     },
     {
       title: "Pay securely",

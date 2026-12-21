@@ -6,7 +6,7 @@ export default function NotFound() {
     <>
       <PageHero
         headline="We could not find that page"
-        subhead="If a link asked you to pay, do not. Go to fege.africa."
+        subhead="If a message asked you to pay, do not. Go to fege.africa."
         cta="Back home"
         ctaHref="/"
         crumb="Not found"
