@@ -22,7 +22,10 @@ export const metadata: Metadata = {
   },
   description,
   applicationName: "Fege",
-  metadataBase: new URL("https://fege.africa"),
+  metadataBase: new URL("https://fege.ng"),
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: [{ url: "/fege-icon.png", type: "image/png", sizes: "512x512" }],
     apple: [{ url: "/fege-icon.png", type: "image/png", sizes: "512x512" }],
@@ -30,16 +33,16 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "https://fege.africa",
+    url: "https://fege.ng",
     siteName: "Fege",
     title: shareTitle,
     description,
     images: [
       {
-        url: "/fegelogo.png",
-        width: 1004,
-        height: 650,
-        alt: "Fege",
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Fege — Build instant trust for your business",
       },
     ],
   },
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: shareTitle,
     description,
-    images: ["/fegelogo.png"],
+    images: ["/og-image.jpg"],
   },
 };
 
