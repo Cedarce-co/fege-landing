@@ -21,9 +21,9 @@ export type LegalDoc = {
 export const privacy: LegalDoc = {
   headline: "Privacy Policy",
   subhead: "What we collect, why we collect it, and the choices you have.",
-  updated: "9 December 2026",
+  updated: "21 December 2026",
   intro: [
-    "Fege is a product of Cedarce Technologies, Lekki, Lagos, Nigeria (\"Fege\", \"we\", \"us\"). This policy explains how we handle personal data when you use the Fege website at fege.africa, the Fege Seller App for Android and iOS, and the Deal Pages we send to buyers.",
+    "Fege is a product of Cedarce Technologies, Lekki, Lagos, Nigeria (\"Fege\", \"we\", \"us\"). This policy explains how we handle personal data when you use the Fege website at fege.africa, the Fege Seller App for Android and iOS, and the contract pages buyers open from a seller.",
     "We follow the Nigeria Data Protection Act 2023. We collect only what we need to run safe transactions, and we never sell your personal data.",
   ],
   sections: [
@@ -35,14 +35,14 @@ export const privacy: LegalDoc = {
         "Identity details used to verify you, such as your NIN or BVN, checked through a licensed verification provider.",
         "Payout details: the bank account you want paid into. The account name must match your verified name.",
         "Business details: logo, description, category, pickup location, policies and operating hours.",
-        "Contracts you create: the goods, prices, photos, delivery terms and your buyer's name and phone number.",
+        "Contracts you create: the goods, prices, photos, delivery terms and your buyer's name. A buyer phone is optional when you create the contract.",
         "Your device location, only when you allow it, to set your business or pickup address.",
       ],
     },
     {
       title: "Information from buyers",
       paragraphs: [
-        "When a buyer opens a Deal Page and pays, we collect their name, phone number, optional email address, delivery address and, if they allow it, a map location. Card and bank payments are handled by our licensed payment partners. Fege does not store full card numbers.",
+        "When a buyer opens a contract page and pays, we collect their name, phone number, optional email address, delivery address and, if they allow it, a map location. Card and bank payments are handled by our licensed payment partners. Fege does not store full card numbers.",
       ],
     },
     {
@@ -150,15 +150,15 @@ export const privacy: LegalDoc = {
 export const terms: LegalDoc = {
   headline: "Terms of Use",
   subhead: "The rules for using Fege, for sellers and for buyers.",
-  updated: "9 December 2026",
+  updated: "21 December 2026",
   intro: [
-    "These terms are an agreement between you and Cedarce Technologies, Lekki, Lagos, Nigeria (\"Fege\", \"we\", \"us\"). They apply to the Fege website at fege.africa, the Fege Seller App and every Deal Page. By creating an account, opening a Deal Page to pay, or using Fege in any other way, you accept these terms and our Privacy Policy.",
+    "These terms are an agreement between you and Cedarce Technologies, Lekki, Lagos, Nigeria (\"Fege\", \"we\", \"us\"). They apply to the Fege website at fege.africa, the Fege Seller App and every contract page. By creating an account, opening a contract page to pay, or using Fege in any other way, you accept these terms and our Privacy Policy.",
   ],
   sections: [
     {
       title: "What Fege is",
       paragraphs: [
-        "Fege is a transaction contract solution, not an invoice and not just escrow. A seller sends a contract that sets out the goods, the price and the delivery terms. When the buyer accepts and pays, the money is held by our licensed partner until the buyer confirms the goods or the check window ends with no problem reported. Then the money is released to the seller.",
+        "Fege is a transaction contract solution, not an invoice and not just escrow. A seller creates a contract that sets out the goods, the price and the delivery terms, then shares the official Fege contract page in the chat they are already in. When the buyer opens that contract page, adds their phone, accepts and pays, the money is held by our licensed partner until the buyer confirms the goods or the check window ends with no problem reported. Then the money is released to the seller.",
         "Fege is not a bank and is not the buyer or seller of any goods. The sale is between the buyer and the seller. Fege provides the contract, the payment hold, tracking, evidence and dispute review.",
       ],
     },
@@ -214,7 +214,7 @@ export const terms: LegalDoc = {
         "Commit fraud, launder money, or pretend to be someone else.",
         "Send spam, or contact buyers who did not agree to be contacted.",
         "Copy, reverse engineer, overload or interfere with Fege, or use it to harm others.",
-        "Create fake messages or pages that look like Fege. Official Fege links are on fege.africa only.",
+        "Create fake messages or pages that look like Fege. Official Fege pages are on fege.africa only.",
       ],
     },
     {

@@ -25,8 +25,8 @@ export default function ForBuyersPage() {
         headline={pages.forBuyers.headline}
         subhead={pages.forBuyers.subhead}
         image="/images/vitaly-gariev-AixitSFNrBc-unsplash.jpg"
-        cta="Open sample Deal Page"
-        ctaHref="/d/demo"
+        cta="Open sample contract"
+        ctaHref="/c/demo"
       />
       <section className="relative overflow-hidden py-14 text-white md:py-28">
         <img
@@ -42,14 +42,15 @@ export default function ForBuyersPage() {
             <div className="mt-12 max-w-2xl">
               <p className="text-lg text-white/75">
                 You are right not to pay before you see the goods. The seller is
-                right not to send them before they are paid. Review the terms, pay on
-                Fege, track fulfilment, then confirm only when the goods arrive. If
+                right not to send them before they are paid. Open the official Fege
+                contract page in the chat, add your phone, review the terms, pay on Fege,
+                track fulfilment, then confirm only when the goods arrive. If
                 something is wrong, raise it with evidence before the check window
                 ends.
               </p>
               <div className="mt-6">
-                <Button href="/d/demo" variant="white" size="lg">
-                  Open sample Deal Page
+                <Button href="/c/demo" variant="white" size="lg">
+                  Open sample contract
                 </Button>
               </div>
             </div>

@@ -6,14 +6,14 @@ export default function NotFound() {
     <>
       <PageHero
         headline="We could not find that page"
-        subhead="If a link asked you to pay, do not. Go to fege.africa."
+        subhead="If a message asked you to pay, do not. Go to fege.africa."
         cta="Back home"
         ctaHref="/"
         crumb="Not found"
       />
       <div className="section-pad page-width flex justify-center py-12">
-        <Button href="/d/demo" variant="white" size="lg">
-          Sample Deal Page
+        <Button href="/c/demo" variant="white" size="lg">
+          Sample contract page
         </Button>
       </div>
     </>

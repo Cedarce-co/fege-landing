@@ -40,16 +40,15 @@ export function Hero() {
   const { hero } = home;
 
   return (
-    <section className="relative overflow-hidden bg-fege-blue lg:h-[100svh] lg:min-h-[680px]">
-      <div className="page-width relative px-5 md:px-6 lg:h-full">
-
-        {/* Text: upper-left inside shell — h1 full shell width like Revolut, sub ~300px */}
-        <div className="relative z-10 pt-24 lg:pt-[7.5rem]">
+    <section className="relative overflow-hidden bg-fege-blue lg:h-[100svh] lg:min-h-[720px]">
+      <div className="page-width relative flex flex-col px-5 md:px-6 lg:h-full">
+        {/* Row 1 — copy. On desktop, leave room on the right for the deal frame. */}
+        <div className="relative z-10 pt-24 lg:max-w-[calc(100%-min(300px,34%)-2rem)] lg:pt-[7.5rem]">
           <motion.h1
             initial={reduce ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="max-w-[18ch] text-[2.75rem] leading-[1.05] font-medium tracking-[-0.045em] text-white sm:text-5xl lg:max-w-none lg:text-[5.25rem] lg:leading-[1.05]"
+            className="text-[2.75rem] leading-[1.05] font-medium tracking-[-0.045em] text-white sm:text-5xl lg:text-[clamp(3rem,4.8vw,5.25rem)] lg:leading-[1.05]"
           >
             {hero.headline}
           </motion.h1>
@@ -72,21 +71,21 @@ export function Hero() {
             </DownloadButton>
           </motion.div>
         </div>
-      </div>
 
-      {/* Amount frame centered on the subject, like Revolut's card */}
-      <motion.div
-        initial={reduce ? false : { opacity: 0, y: 18 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-        className="relative z-10 mx-auto mt-6 w-[170px] pb-6 lg:absolute lg:bottom-3 lg:left-[52%] lg:mx-0 lg:mt-0 lg:w-[280px] lg:-translate-x-1/2 lg:pb-0"
-      >
-        <AmountFrame
-          label={hero.overlayLabel}
-          amount={hero.overlayAmount}
-          action={hero.overlayAction}
-        />
-      </motion.div>
+        {/* Row 2 — in flow on mobile; pinned bottom-right on desktop so it never covers copy */}
+        <motion.div
+          initial={reduce ? false : { opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+          className="relative z-20 mx-auto mt-8 w-[170px] pb-8 sm:w-[190px] lg:absolute lg:right-0 lg:bottom-3 lg:left-auto lg:mx-0 lg:mt-0 lg:w-[clamp(220px,28%,300px)] lg:translate-x-0 lg:pb-0"
+        >
+          <AmountFrame
+            label={hero.overlayLabel}
+            amount={hero.overlayAmount}
+            action={hero.overlayAction}
+          />
+        </motion.div>
+      </div>
     </section>
   );
 }

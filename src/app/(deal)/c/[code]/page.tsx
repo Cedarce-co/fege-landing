@@ -28,12 +28,12 @@ async function DealContent({ params }: PageProps) {
   return <DealPageView deal={deal} />;
 }
 
-export default function DealRoutePage({ params }: PageProps) {
+export default function ContractRoutePage({ params }: PageProps) {
   return (
     <Suspense
       fallback={
         <div className="flex min-h-[100svh] items-center justify-center bg-fege-fog text-fege-muted">
-          Loading deal…
+          Loading contract…
         </div>
       }
     >

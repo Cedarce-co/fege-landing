@@ -30,7 +30,7 @@ function DealFrame({
   return (
     <div className="w-[min(78vw,300px)] xl:w-[330px]">
       <div className="flex h-[200px] flex-col items-center justify-end rounded-[1.75rem] border border-white/80 bg-transparent px-5 pb-4 text-center text-white lg:h-[230px] lg:rounded-[2rem] lg:pb-5">
-        <p className="text-[15px] font-medium text-white/90">Deal</p>
+        <p className="text-[15px] font-medium text-white/90">Contract</p>
         <p className="mt-1 text-[3.25rem] leading-none font-medium tracking-[-0.045em] xl:text-[3.75rem]">
           {amount}
         </p>
@@ -92,7 +92,7 @@ export function DealPageView({ deal }: DealPageViewProps) {
               className="mt-5 max-w-[26rem] text-base leading-relaxed text-white drop-shadow-[0_1px_10px_rgba(0,0,0,0.35)] xl:text-lg"
             >
               A Fege contract from {deal.businessName} for {deal.quantity} {deal.productName}.
-              Review the terms, pay securely, track fulfilment, then confirm when you
+              Add your phone, review the terms, pay securely, track fulfilment, then confirm when you
               see the goods.
             </motion.p>
             <motion.div
@@ -133,7 +133,7 @@ export function DealPageView({ deal }: DealPageViewProps) {
               className="mt-4 max-w-md text-base leading-relaxed text-white/95"
             >
               A Fege contract from {deal.businessName} for {deal.quantity} {deal.productName}.
-              Review the terms, pay securely, track fulfilment, then confirm when you
+              Add your phone, review the terms, pay securely, track fulfilment, then confirm when you
               see the goods.
             </motion.p>
             <div className="mt-6">
@@ -154,9 +154,9 @@ export function DealPageView({ deal }: DealPageViewProps) {
         />
         <div className="absolute inset-0 bg-[#07141c]/84" />
         <div className="section-pad page-width relative">
-        <Breadcrumbs label="Deal" className="mb-6" />
+        <Breadcrumbs label="Contract" className="mb-6" />
         <p className="text-sm font-medium text-white/60">
-          Order for {deal.buyerName} · {deal.createdLabel}
+          Sample contract · {deal.createdLabel}
         </p>
         <h2 className="mt-3 max-w-[16ch] text-4xl leading-[1.05] font-medium tracking-[-0.04em] md:text-6xl">
           {dealCopy.protectionTitle}
@@ -184,7 +184,7 @@ export function DealPageView({ deal }: DealPageViewProps) {
         <div className="section-pad page-width py-14 md:py-16">
           <p className="text-lg font-medium md:text-xl">{dealCopy.safety}</p>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/70">
-            {deal.messagePreview}
+            <span className="whitespace-pre-line">{deal.messagePreview}</span>
           </p>
         </div>
       </section>

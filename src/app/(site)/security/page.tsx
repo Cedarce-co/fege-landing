@@ -23,7 +23,7 @@ export default function SecurityPage() {
         subhead={pages.security.subhead}
         image="/images/atm1.jpg"
         cta="See a sample contract"
-        ctaHref="/d/demo"
+        ctaHref="/c/demo"
       />
       <section className="relative overflow-hidden py-14 text-white md:py-28">
         <img
@@ -40,7 +40,7 @@ export default function SecurityPage() {
               {home.security.body}
             </p>
             <div className="mt-8">
-              <Button href="/d/demo" variant="white" size="lg">
+              <Button href="/c/demo" variant="white" size="lg">
                 See a sample contract
               </Button>
             </div>
